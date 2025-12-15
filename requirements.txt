@@ -1,0 +1,2 @@
+# No external libraries required
+# App uses: Python 3.8+ and Tkinter (standard library)
